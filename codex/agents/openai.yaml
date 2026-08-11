@@ -1,0 +1,6 @@
+interface:
+  display_name: "Get to the f**ing point"
+  short_description: "Plain English first. Technical detail only when needed."
+  default_prompt: "Use $get-to-the-point to translate this into plain English, lead with the final message, and keep only necessary technical detail."
+policy:
+  allow_implicit_invocation: false
